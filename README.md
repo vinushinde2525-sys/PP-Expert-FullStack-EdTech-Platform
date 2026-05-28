@@ -191,9 +191,9 @@ npm run dev
 
 ## 📸 Screenshots
 
-![homepage](image.png)
+![homepage](image-2.png)
 
-![coursepage](image-1.png)
+![coursepage](image-3.png)
 
 
 
